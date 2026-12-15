@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidden Feelings | A safe space for your heart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">♡</span> hidden feelings</a>
+  <span class="top-note">a little space for a lot of feelings</span>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="pulse"></span> YOUR QUIET CORNER OF THE INTERNET</div>
+    <h1>Some feelings<br>need a <span>safe place.</span></h1>
+    <p class="hero-copy">You don't have to explain everything perfectly.<br>Just start wherever your heart is.</p>
+    <a href="#feelings" class="primary-btn">Let it out <span>↗</span></a>
+    <div class="floating-note note-left">you are allowed<br>to feel everything ♡</div>
+    <div class="floating-note note-right">no judgement.<br>just a little kindness.</div>
+  </section>
+
+  <section class="feelings-section" id="feelings">
+    <div class="section-heading">
+      <div><div class="eyebrow">A CONVERSATION WITH YOUR HEART</div><h2>How are you <span>really?</span></h2></div>
+      <div class="tiny-star">✦</div>
+    </div>
+    <div class="mood-grid">
+      <button class="mood-card" data-mood="sad"><span>☁</span><strong>A little sad</strong><small>Some days feel heavy.</small></button>
+      <button class="mood-card" data-mood="lonely"><span>☾</span><strong>Feeling lonely</strong><small>Wish someone understood.</small></button>
+      <button class="mood-card" data-mood="confused"><span>✧</span><strong>All confused</strong><small>Too much on my mind.</small></button>
+      <button class="mood-card" data-mood="hopeful"><span>♡</span><strong>Finding hope</strong><small>Maybe tomorrow is softer.</small></button>
+    </div>
+  </section>
+
+  <section class="ai-section">
+    <div class="ai-intro">
+      <div class="ai-symbol">✧</div>
+      <div class="eyebrow">MEET YOUR FEELINGS COMPANION</div>
+      <h2>Talk it out.<br><span>You matter here.</span></h2>
+      <p>A gentle little chat space to share what's on your mind. No perfect words needed.</p>
+      <div class="privacy-note">♡ This demo keeps chat messages in this page only. Don't share passwords or identifying details.</div>
+    </div>
+    <div class="chat-card">
+      <div class="chat-header"><div class="avatar">✧</div><div><strong>Feelings AI</strong><small><span class="online-dot"></span> here to listen</small></div><span class="chat-menu">•••</span></div>
+      <div class="chat-messages" id="messages">
+        <div class="bubble bot">Hey, I'm here. 🌙<br>What's been on your heart lately?</div>
+      </div>
+      <div class="suggestions"><button>I'm feeling low</button><button>I need some advice</button></div>
+      <form id="chat-form"><input id="chat-input" placeholder="Type what's on your mind..." autocomplete="off"><button class="send-btn" aria-label="Send">↗</button></form>
+      <div class="chat-foot">A kind space, not a replacement for trusted people or professional support.</div>
+    </div>
+  </section>
+
+  <section class="secret-section">
+    <div class="secret-icon">⌁</div><div class="eyebrow">A LITTLE MORE PRIVATE</div>
+    <h2>Some pages are <span>just for you.</span></h2>
+    <p>Enter a secret code to open a hidden corner.</p>
+    <form id="secret-form" class="secret-form"><input id="secret-code" placeholder="Enter your secret code" autocomplete="off"><button class="primary-btn">Unlock <span>↗</span></button></form>
+    <div id="secret-result" class="secret-result" aria-live="polite"></div>
+    <div id="private-content" class="private-content" hidden></div>
+    <small class="demo-warning">Demo only: real private pages need server-side password protection.</small>
+  </section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-icon">♡</span> hidden feelings</a><span>Made for the feelings we don't always say out loud.</span><span>© 2026</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
